@@ -1,0 +1,11 @@
+{
+  "name": "forensight",
+  "private": true,
+  "scripts": {
+    "dev:backend": "npm run dev --prefix Backend",
+    "dev:frontend": "npm run dev --prefix Frontend",
+    "dev:ml:deps": "cd ml-service && .venv/bin/pip install -r requirements.txt",
+    "dev:ml": "node scripts/ml-dev.cjs",
+    "dev:ml:kill": "node scripts/ml-kill.cjs"
+  }
+}

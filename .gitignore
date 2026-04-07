@@ -1,0 +1,13 @@
+node_modules/
+.env
+.env.*
+__pycache__/
+*.log
+dist/
+build/
+.venv/
+ml-service/__pycache__/
+Backend/config/policies.json
+.DS_Store
+**/.ipynb_checkpoints/
+*.joblib
